@@ -7,7 +7,7 @@ name = "changedetection"
 description.en = "Web page change detection, website watcher, restock monitor and notification service"
 description.fr = "Détection des changements de pages web, surveillance des stocks et service de notification"
 
-version = "0.71.4~ynh1"
+version = "0.71.5~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -39,8 +39,8 @@ ram.runtime = "80M"
 [resources]
     [resources.sources]
     [resources.sources.main]
-    url = "https://github.com/dgtlmoon/changedetection.io/archive/refs/tags/0.71.4.tar.gz"
-    sha256 = "8628d6598d5a50bf54cfe2ca86273d24c73db83b18ad030c38b2be814a61fa45"
+    url = "https://github.com/dgtlmoon/changedetection.io/archive/refs/tags/0.71.5.tar.gz"
+    sha256 = "29efa806743690ca4ba649c34fe0cc9556d0619b227e6ead9ae070a54a0a4b0f"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
